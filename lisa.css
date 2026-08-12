@@ -1,0 +1,7 @@
+body{
+    min-height: 132vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url("651041639_938553268651884_3458707099103199087_n.jpg") center/cover no-repeat;
+}

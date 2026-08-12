@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rebeccapurple;
+}
+.box {
+    width: 300px;
+    margin: 80px auto;
+    padding: 20px;
+    background: red;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    position: relative;
+}
+form {
+    text-align: center;
+}
+h2 {
+    margin-bottom: 20px;
+}
+label {
+    display: inline-block;
+    width: 10%;
+    text-align: center;
+}
+input[type="text"] {
+    width: 75%;
+    padding: 7px;
+    margin-bottom: 9px;
+}
+input[type="submit"] {
+    width: 33%;
+    padding: 10px;
+    background: blue;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 10px;
+}
+input[type="submit"]:hover {
+    background: #45a049;
+}
+a[href="view.php"] {
+    position: absolute;
+    right: 20px;
+    bottom: 116px;
+    font-size: 13px;
+    color: #555;
+    text-decoration: none;
+    transition: 0.3s;
+}
+a[href="view.php"]:hover {
+    color: red;
+    text-decoration: underline;
+}
+a {
+    display: block;
+    margin-top: 8px;
+    text-decoration: none;
+    color: #333;
+}
+a i {
+    font-size: 24px;
+    margin-top: 5px;
+}

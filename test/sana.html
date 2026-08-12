@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="jihyo.css">
+</head>
+<body>
+<div class="container">
+    <div class="sidebar">
+        <h3>Welcome</h3>
+        <button class="hamburger" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+            <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links">
+            <a href="#" class="active">Register</a>
+            <a href="view.php">View User</a>
+            <a href="#">Logout</a>
+        </div>
+    </div>
+    <div class="main">
+        <div class="form-container">
+            <h2>Registration Form</h2>
+            <form method="POST">
+                <div class="grid-form">
+                    <div class="form-group">
+                        <label>Firstname</label>
+                        <input type="text" name="firstname" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Middlename</label>
+                        <input type="text" name="middlename" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Lastname</label>
+                        <input type="text" name="lastname" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Province</label>
+                        <input type="text" name="province" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Municipality</label>
+                        <input type="text" name="municipality" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Barangay</label>
+                        <input type="text" name="barangay" required>
+                    </div>
+                    <button type="submit" name="save">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+</body>
+</html>
